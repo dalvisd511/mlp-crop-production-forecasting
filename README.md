@@ -1,0 +1,1 @@
+“The modest R² reflects the complexity of agricultural systems and the absence of climatic variables. However, the model demonstrates meaningful predictive capability using socio-economic and production indicators alone.”
